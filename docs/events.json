@@ -1,209 +1,393 @@
 {
- "period": "11/19–12/17",
- "updated": "2026-11-19",
+ "period": "11/30–12/28",
+ "period_en": "30 Nov – 28 Dec",
+ "updated": "2026-11-30",
  "regions": [
   {
    "name": "London Area",
    "events": [
     {
      "city": "London",
-     "when": "11/24 周二（11/23 有 Networking Blitz）",
-     "name": "Finance Magnates Summit London",
-     "tracks": [
-      "Fintech",
-      "Sell-side"
-     ],
-     "type": "Conference",
-     "place": "Old Billingsgate",
-     "fee": "收费",
-     "free": false,
-     "deadline": null,
-     "women": null,
-     "rec": false,
-     "link": "https://www.fintechweekly.com/fintech-conferences/finance-magnates-london-summit-2026",
-     "when_en": "Tue 24 Nov (Networking Blitz on Mon 23 Nov)",
-     "fee_en": "Paid",
-     "place_en": "Old Billingsgate",
-     "type_en": "Conference",
-     "tracks_en": [
-      "Fintech",
-      "Sell-side"
-     ],
-     "name_en": "Finance Magnates Summit London"
-    },
-    {
-     "city": "London",
-     "when": "11/25 周三 18:00–20:00",
-     "name": "Data & AI London Meetup #18",
+     "when": "12/1 周二 17:30–21:00",
+     "when_en": "Tue 1 Dec, 17:30–21:00",
+     "name": "PyData London - 112th Meetup",
+     "name_en": "PyData London - 112th Meetup",
      "tracks": [
       "Data"
      ],
+     "tracks_en": [
+      "Data"
+     ],
      "type": "Meetup",
-     "place": "100 Liverpool St, EC2M 2AT",
+     "type_en": "Meetup",
+     "place": "报名后公布",
+     "place_en": "Shared after registration",
      "fee": "免费",
+     "fee_en": "Free",
      "free": true,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
-     "rec": true,
-     "link": "https://www.planomato.com/en/london/p/data-and-ai-london-meetup-18",
-     "when_en": "Wed 25 Nov, 18:00–20:00",
-     "fee_en": "Free",
-     "place_en": "100 Liverpool St, EC2M 2AT",
-     "type_en": "Meetup",
-     "tracks_en": [
-      "Data"
-     ],
-     "name_en": "Data & AI London Meetup #18"
+     "rec": false,
+     "link": "https://www.meetup.com/pydata-london-meetup/events/317483522/"
     },
     {
      "city": "London",
-     "when": "11/26 周四 8:00–10:00",
-     "name": "London FinTechs Network \"Tech Toast\" 早餐会",
+     "when": "12/1 周二 18:00–20:00",
+     "when_en": "Tue 1 Dec, 18:00–20:00",
+     "name": "AI × Marketing & Creative Speed Networking London",
+     "name_en": "AI × Marketing & Creative Speed Networking London",
      "tracks": [
-      "Fintech"
+      "Marketing"
      ],
-     "type": "Networking",
-     "place": "Bonds Mayfair, W1S 1AR",
-     "fee": "见 Eventbrite",
+     "tracks_en": [
+      "Marketing"
+     ],
+     "type": "Speed Networking",
+     "type_en": "Speed Networking",
+     "place": "Hampton by Hilton London Waterloo",
+     "place_en": "Hampton by Hilton London Waterloo",
+     "fee": "£25",
+     "fee_en": "Paid (£25)",
      "free": false,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/1992353362540",
-     "when_en": "Thu 26 Nov, 8:00–10:00",
-     "fee_en": "See Eventbrite",
-     "place_en": "Bonds Mayfair, W1S 1AR",
-     "type_en": "Networking",
-     "tracks_en": [
-      "Fintech"
-     ],
-     "name_en": "London FinTechs Network \"Tech Toast\" Breakfast"
-    },
-    {
-     "city": "London",
-     "when": "11/26 周四 19:00",
-     "name": "Friendly Data Meetup · Fireside: AI with Prod Data",
-     "tracks": [
-      "Data"
-     ],
-     "type": "Meetup",
-     "place": "Quantspark, 230 Blackfriars Rd",
-     "fee": "未标明",
-     "free": false,
-     "deadline": null,
-     "women": null,
-     "rec": false,
-     "link": "https://luma.com/7kqyiejv",
-     "when_en": "Thu 26 Nov, 19:00",
-     "fee_en": "Not stated",
-     "place_en": "Quantspark, 230 Blackfriars Rd",
-     "type_en": "Meetup",
-     "tracks_en": [
-      "Data"
-     ],
-     "name_en": "Friendly Data Meetup · Fireside: AI with Prod Data"
+     "link": "https://www.meetup.com/speed-network-now/events/316502717/"
     },
     {
      "city": "London",
      "when": "12/1 周二 18:30–21:30",
+     "when_en": "Tue 1 Dec, 18:30–21:30",
      "name": "Agentic AI, FinTech & Digital Innovation",
+     "name_en": "Agentic AI, FinTech & Digital Innovation",
      "tracks": [
+      "Fintech",
+      "Data"
+     ],
+     "tracks_en": [
       "Fintech",
       "Data"
      ],
      "type": "Networking",
+     "type_en": "Networking",
      "place": "Sycamore Covent Garden",
+     "place_en": "Sycamore Covent Garden",
      "fee": "收费",
+     "fee_en": "Paid",
      "free": false,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/agentic-ai-fintech-digital-innovation-tickets-2003873894762",
-     "when_en": "Tue 1 Dec, 18:30–21:30",
-     "fee_en": "Paid",
-     "place_en": "Sycamore Covent Garden",
-     "type_en": "Networking",
-     "tracks_en": [
-      "Fintech",
-      "Data"
-     ],
-     "name_en": "Agentic AI, FinTech & Digital Innovation"
+     "link": "https://www.eventbrite.co.uk/e/agentic-ai-fintech-digital-innovation-tickets-2003873894762"
     },
     {
      "city": "London",
-     "when": "12/1–12/2 周二–周三",
+     "when": "12/1–12/2 周二–周三（时间见官网）",
+     "when_en": "Tue 1 Dec – Wed 2 Dec, times on official site",
      "name": "FinTech Connect 2026",
+     "name_en": "FinTech Connect 2026",
      "tracks": [
+      "Fintech",
+      "Banking"
+     ],
+     "tracks_en": [
       "Fintech",
       "Banking"
      ],
      "type": "Conference / Expo",
+     "type_en": "Conference / Expo",
      "place": "ExCeL London",
+     "place_en": "ExCeL London",
      "fee": "见官网注册页",
+     "fee_en": "See registration page",
      "free": false,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.excel.london/whats-on/fintech-connect",
-     "when_en": "Tue 1 Dec – Wed 2 Dec",
-     "fee_en": "See official registration page",
-     "place_en": "ExCeL London",
-     "type_en": "Conference / Expo",
-     "tracks_en": [
-      "Fintech",
-      "Banking"
+     "link": "https://www.excel.london/whats-on/fintech-connect"
+    },
+    {
+     "city": "London",
+     "when": "12/3 周四 18:00–20:00",
+     "when_en": "Thu 3 Dec, 18:00–20:00",
+     "name": "Exploring Agentic AI in Financial Services",
+     "name_en": "Exploring Agentic AI in Financial Services",
+     "tracks": [
+      "Fintech"
      ],
-     "name_en": "FinTech Connect 2026"
+     "tracks_en": [
+      "Fintech"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "X4 Technology, 58 Victoria Embankment",
+     "place_en": "X4 Technology, 58 Victoria Embankment",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": true,
+     "link": "https://www.meetup.com/ai-operators-global/events/317478743/"
+    },
+    {
+     "city": "London",
+     "when": "12/3 周四 18:00–21:00",
+     "when_en": "Thu 3 Dec, 18:00–21:00",
+     "name": "Women in Business and Finance Networking",
+     "name_en": "Women in Business and Finance Networking",
+     "tracks": [
+      "Finance"
+     ],
+     "tracks_en": [
+      "Finance"
+     ],
+     "type": "Networking",
+     "type_en": "Networking",
+     "place": "77 Marsh Wall (SQB), Canary Wharf",
+     "place_en": "77 Marsh Wall (SQB), Canary Wharf",
+     "fee": "免费票起，最高 £25",
+     "fee_en": "Free tickets available (up to £25)",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/women-in-business-and-finance-womens-networking-event-in-london-tickets-2005300731469"
     },
     {
      "city": "London",
      "when": "12/4 周五 10:00–12:00",
+     "when_en": "Fri 4 Dec, 10:00–12:00",
      "name": "Marketer to Marketing Engineer: Build Your First AI Marketing Agent",
+     "name_en": "Marketer to Marketing Engineer: Build Your First AI Marketing Agent",
      "tracks": [
       "Marketing"
      ],
-     "type": "Workshop（The Marketing Society 合办）",
-     "place": "Into-it office",
-     "fee": "收费",
-     "free": false,
-     "deadline": null,
-     "women": null,
-     "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/marketer-to-marketing-engineer-build-your-first-ai-marketing-agent-tickets-2003466244469",
-     "when_en": "Fri 4 Dec, 10:00–12:00",
-     "fee_en": "Paid",
-     "place_en": "Into-it office",
-     "type_en": "Workshop (with The Marketing Society)",
      "tracks_en": [
       "Marketing"
      ],
-     "name_en": "Marketer to Marketing Engineer: Build Your First AI Marketing Agent"
+     "type": "Workshop",
+     "type_en": "Workshop",
+     "place": "Into-it office",
+     "place_en": "Into-it office",
+     "fee": "收费",
+     "fee_en": "Paid",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/marketer-to-marketing-engineer-build-your-first-ai-marketing-agent-tickets-2003466244469"
+    },
+    {
+     "city": "London",
+     "when": "12/8 周二 18:30–21:30",
+     "when_en": "Tue 8 Dec, 18:30–21:30",
+     "name": "FinTech, Tech, AI Business Networking (Canary Wharf)",
+     "name_en": "FinTech, Tech, AI Business Networking (Canary Wharf)",
+     "tracks": [
+      "Fintech"
+     ],
+     "tracks_en": [
+      "Fintech"
+     ],
+     "type": "Networking",
+     "type_en": "Networking",
+     "place": "Qibo Skybar, Dorsett Canary Wharf",
+     "place_en": "Qibo Skybar, Dorsett Canary Wharf",
+     "fee": "£7.5 起",
+     "fee_en": "Paid (from £7.50)",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/fintech-tech-ai-business-networking-event-in-london-canary-wharf-tickets-2003051858028"
+    },
+    {
+     "city": "London",
+     "when": "12/9 周三 18:00–20:00",
+     "when_en": "Wed 9 Dec, 18:00–20:00",
+     "name": "ODSC AI Skills Accelerator London",
+     "name_en": "ODSC AI Skills Accelerator London",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "Snowflake UK, 3 Crown Place",
+     "place_en": "Snowflake UK, 3 Crown Place",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/london-data-science-odsc/events/317604970/"
+    },
+    {
+     "city": "London",
+     "when": "12/10 周四 08:00–10:00",
+     "when_en": "Thu 10 Dec, 08:00–10:00",
+     "name": "London FinTechs Network City Xmas \"Tech Toast\"",
+     "name_en": "London FinTechs Network City Xmas \"Tech Toast\"",
+     "tracks": [
+      "Fintech"
+     ],
+     "tracks_en": [
+      "Fintech"
+     ],
+     "type": "Networking",
+     "type_en": "Networking",
+     "place": "Polo Bar, 176 Bishopsgate",
+     "place_en": "Polo Bar, 176 Bishopsgate",
+     "fee": "£33 起",
+     "fee_en": "Paid (from £33)",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/london-fintechs-network-city-xmas-tech-toast-make-fintech-connections-tickets-1998867325980"
+    },
+    {
+     "city": "London",
+     "when": "12/10 周四 10:00–15:00",
+     "when_en": "Thu 10 Dec, 10:00–15:00",
+     "name": "Machine Learning and Probability: Missing Data Solutions",
+     "name_en": "Machine Learning and Probability: Missing Data Solutions",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Workshop",
+     "type_en": "Workshop",
+     "place": "Connaught House, LSE",
+     "place_en": "Connaught House, LSE",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/machine-learning-and-probability-missing-data-solutions-and-analyses-tickets-2003282329374"
     },
     {
      "city": "London",
      "when": "12/11 周五 18:00–20:00",
+     "when_en": "Fri 11 Dec, 18:00–20:00",
      "name": "Women in Finance & FinTech Speed Networking",
+     "name_en": "Women in Finance & FinTech Speed Networking",
      "tracks": [
       "Finance",
       "Fintech"
      ],
-     "type": "Speed Networking",
-     "place": "Hampton by Hilton London Waterloo",
-     "fee": "收费",
-     "free": false,
-     "deadline": null,
-     "women": "theme",
-     "rec": true,
-     "link": "https://www.eventbrite.co.uk/e/women-in-finance-fintech-speed-networking-london-tickets-2000151945311",
-     "when_en": "Fri 11 Dec, 18:00–20:00",
-     "fee_en": "Paid",
-     "place_en": "Hampton by Hilton London Waterloo",
-     "type_en": "Speed Networking",
      "tracks_en": [
       "Finance",
       "Fintech"
      ],
-     "name_en": "Women in Finance & FinTech Speed Networking"
+     "type": "Speed Networking",
+     "type_en": "Speed Networking",
+     "place": "Hampton by Hilton London Waterloo",
+     "place_en": "Hampton by Hilton London Waterloo",
+     "fee": "收费",
+     "fee_en": "Paid",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/women-in-finance-fintech-speed-networking-london-tickets-2000151945311"
+    },
+    {
+     "city": "London",
+     "when": "12/15 周二 18:30–21:30",
+     "when_en": "Tue 15 Dec, 18:30–21:30",
+     "name": "Finance, Banking, Investments & Fintech Networking",
+     "name_en": "Finance, Banking, Investments & Fintech Networking",
+     "tracks": [
+      "Finance",
+      "Fintech"
+     ],
+     "tracks_en": [
+      "Finance",
+      "Fintech"
+     ],
+     "type": "Networking",
+     "type_en": "Networking",
+     "place": "Sycamore Covent Garden",
+     "place_en": "Sycamore Covent Garden",
+     "fee": "见报名页",
+     "fee_en": "See registration page",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/london-networking-for-startups-professionals/events/317416703/"
+    },
+    {
+     "city": "London",
+     "when": "12/18 周五 18:30–20:30",
+     "when_en": "Fri 18 Dec, 18:30–20:30",
+     "name": "Women on the RISE Networking Evening",
+     "name_en": "Women on the RISE Networking Evening",
+     "tracks": [
+      "通用"
+     ],
+     "tracks_en": [
+      "General"
+     ],
+     "type": "Networking",
+     "type_en": "Networking",
+     "place": "Grill 88, Grosvenor Square",
+     "place_en": "Grill 88, Grosvenor Square",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.meetup.com/london-women-on-the-rise-meetup-group/events/310271530/"
+    },
+    {
+     "city": "London",
+     "when": "12/19 周六 16:30–18:30",
+     "when_en": "Sat 19 Dec, 16:30–18:30",
+     "name": "At The Table: Cinema, Cocktails & Conversation",
+     "name_en": "At The Table: Cinema, Cocktails & Conversation",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Social",
+     "type_en": "Social",
+     "place": "EbonyLife Place, 208 Wandsworth Rd",
+     "place_en": "EbonyLife Place, 208 Wandsworth Rd",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.meetup.com/the-women-s-data-ai-table/events/317453526/"
     }
    ]
   },
@@ -212,229 +396,280 @@
    "events": [
     {
      "city": "Manchester",
-     "when": "11/24 周二 18:00–20:00",
-     "name": "Women in AI by Fuzzy Labs · Meetup #1",
+     "when": "12/1 周二 10:00–14:00",
+     "when_en": "Tue 1 Dec, 10:00–14:00",
+     "name": "financeSHOWCASE Manchester",
+     "name_en": "financeSHOWCASE Manchester",
      "tracks": [
-      "Data",
-      "AI"
-     ],
-     "type": "Meetup",
-     "place": "GM Digital Security Hub (DiSH), 47 Lloyd St",
-     "fee": "免费",
-     "free": true,
-     "deadline": null,
-     "women": "theme",
-     "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/women-in-ai-by-fuzzy-labs-meetup-1-24th-november-tickets-2002914198284",
-     "when_en": "Tue 24 Nov, 18:00–20:00",
-     "fee_en": "Free",
-     "place_en": "GM Digital Security Hub (DiSH), 47 Lloyd St",
-     "type_en": "Meetup",
-     "tracks_en": [
-      "Data",
-      "AI"
-     ],
-     "name_en": "Women in AI by Fuzzy Labs · Meetup #1"
-    },
-    {
-     "city": "Manchester",
-     "when": "11/25 周三 13:00–16:30",
-     "name": "Data4All 2026 Conference",
-     "tracks": [
-      "Data"
-     ],
-     "type": "Conference（含校友分享、学生展示）",
-     "place": "Samuel Alexander Building, University of Manchester",
-     "fee": "免费",
-     "free": true,
-     "deadline": null,
-     "women": null,
-     "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/data4all-2026-part-2-conference-tickets-2004886960870",
-     "when_en": "Wed 25 Nov, 13:00–16:30",
-     "fee_en": "Free",
-     "place_en": "Samuel Alexander Building, University of Manchester",
-     "type_en": "Conference (alumni talks, student showcase)",
-     "tracks_en": [
-      "Data"
-     ],
-     "name_en": "Data4All 2026 Conference"
-    },
-    {
-     "city": "Manchester",
-     "when": "11/25 周三 18:00–20:00",
-     "name": "ProductTank Manchester — November",
-     "tracks": [
-      "Tech",
-      "Product"
-     ],
-     "type": "Meetup",
-     "place": "Accenture, No.2 Circle Square",
-     "fee": "免费",
-     "free": true,
-     "deadline": null,
-     "women": null,
-     "rec": false,
-     "link": "https://www.meetup.com/producttank-manchester/events/316782977/",
-     "when_en": "Wed 25 Nov, 18:00–20:00",
-     "fee_en": "Free",
-     "place_en": "Accenture, No.2 Circle Square",
-     "type_en": "Meetup",
-     "tracks_en": [
-      "Tech",
-      "Product"
-     ],
-     "name_en": "ProductTank Manchester — November"
-    },
-    {
-     "city": "Manchester",
-     "when": "11/26 周四 8:00–17:00（晚间 social 17:15–20:15）",
-     "name": "FinTech North: Manchester Conference 2026",
-     "tracks": [
-      "Fintech",
       "Finance"
      ],
-     "type": "Conference",
-     "place": "Whitworth Hall, Oxford Rd",
-     "fee": "见报名页",
-     "free": false,
+     "tracks_en": [
+      "Finance"
+     ],
+     "type": "Showcase",
+     "type_en": "Showcase",
+     "place": "Old Trafford Stadium",
+     "place_en": "Old Trafford Stadium",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": true,
-     "link": "https://www.eventbrite.co.uk/e/fintech-north-manchester-2026-tickets-1993137484871",
-     "when_en": "Thu 26 Nov, 8:00–17:00 (evening social 17:15–20:15)",
-     "fee_en": "See registration page",
-     "place_en": "Whitworth Hall, Oxford Rd",
-     "type_en": "Conference",
-     "tracks_en": [
-      "Fintech",
-      "Finance"
-     ],
-     "name_en": "FinTech North: Manchester Conference 2026"
-    },
-    {
-     "city": "Manchester",
-     "when": "11/26 周四 17:30–20:30",
-     "name": "Empower Together · Festive Get Together",
-     "tracks": [
-      "Tech"
-     ],
-     "type": "Networking",
-     "place": "Kraken Technologies",
-     "fee": "免费",
-     "free": true,
-     "deadline": null,
-     "women": "theme",
-     "rec": false,
-     "link": "https://www.meetup.com/women-in-technology-north/events/316867192/",
-     "when_en": "Thu 26 Nov, 17:30–20:30",
-     "fee_en": "Free",
-     "place_en": "Kraken Technologies",
-     "type_en": "Networking",
-     "tracks_en": [
-      "Tech"
-     ],
-     "name_en": "Empower Together · Festive Get Together"
-    },
-    {
-     "city": "Manchester",
-     "when": "11/26 周四 18:00–20:00",
-     "name": "TechRise #5: Finding Your Feet in a Changing Tech Industry",
-     "tracks": [
-      "Tech",
-      "职业发展"
-     ],
-     "type": "Meetup",
-     "place": "Forward Role",
-     "fee": "免费",
-     "free": true,
-     "deadline": null,
-     "women": null,
-     "rec": false,
-     "link": "https://www.meetup.com/tech-rise-mcr/events/317180496/",
-     "when_en": "Thu 26 Nov, 18:00–20:00",
-     "fee_en": "Free",
-     "place_en": "Forward Role",
-     "type_en": "Meetup",
-     "tracks_en": [
-      "Tech",
-      "Careers"
-     ],
-     "name_en": "TechRise #5: Finding Your Feet in a Changing Tech Industry"
+     "link": "https://www.eventbrite.co.uk/e/financeshowcase-manchester-tickets-1977618142099"
     },
     {
      "city": "Manchester",
      "when": "12/1 周二 10:00–14:00",
+     "when_en": "Tue 1 Dec, 10:00–14:00",
      "name": "marketingSHOWCASE Manchester",
+     "name_en": "marketingSHOWCASE Manchester",
      "tracks": [
       "Marketing"
      ],
-     "type": "Showcase",
-     "place": "Old Trafford",
-     "fee": "免费",
-     "free": true,
-     "deadline": null,
-     "women": null,
-     "rec": true,
-     "link": "https://www.eventbrite.co.uk/e/marketingshowcase-manchester-tickets-1977504253455",
-     "when_en": "Tue 1 Dec, 10:00–14:00",
-     "fee_en": "Free",
-     "place_en": "Old Trafford",
-     "type_en": "Showcase",
      "tracks_en": [
       "Marketing"
      ],
-     "name_en": "marketingSHOWCASE Manchester"
+     "type": "Showcase",
+     "type_en": "Showcase",
+     "place": "Old Trafford Stadium",
+     "place_en": "Old Trafford Stadium",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/marketingshowcase-manchester-tickets-1977504253455"
     },
     {
      "city": "Manchester",
      "when": "12/2 周三 17:45–20:30",
+     "when_en": "Wed 2 Dec, 17:45–20:30",
      "name": "Manchester AI: What Exactly Is an Agent?",
+     "name_en": "Manchester AI: What Exactly Is an Agent?",
      "tracks": [
-      "Data",
-      "AI"
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
      ],
      "type": "Meetup（需实名报名）",
+     "type_en": "Meetup (full name needed to register)",
      "place": "Accenture, Circle Square",
+     "place_en": "Accenture, Circle Square",
      "fee": "免费",
+     "fee_en": "Free",
      "free": true,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.meetup.com/manchester-ai/events/317380024/",
-     "when_en": "Wed 2 Dec, 17:45–20:30",
-     "fee_en": "Free",
-     "place_en": "Accenture, Circle Square",
-     "type_en": "Meetup (full name needed to register)",
-     "tracks_en": [
-      "Data",
-      "AI"
+     "link": "https://www.meetup.com/manchester-ai/events/317380024/"
+    },
+    {
+     "city": "Liverpool",
+     "when": "12/3 周四 16:00–18:00",
+     "when_en": "Thu 3 Dec, 16:00–18:00",
+     "name": "Analyse Your Data Using AI",
+     "name_en": "Analyse Your Data Using AI",
+     "tracks": [
+      "Data"
      ],
-     "name_en": "Manchester AI: What Exactly Is an Agent?"
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Workshop",
+     "type_en": "Workshop",
+     "place": "Liverpool Science Park, 131 Mount Pleasant",
+     "place_en": "Liverpool Science Park, 131 Mount Pleasant",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/analyse-your-data-using-ai-tickets-2004893357001"
     },
     {
      "city": "Manchester",
-     "when": "12/10 周四（预计，待官方发布）",
-     "name": "HER+Data MCR 月度聚会",
+     "when": "12/3 周四 17:30–20:30",
+     "when_en": "Thu 3 Dec, 17:30–20:30",
+     "name": "AWS Cloud Women Manchester · Christmas Social",
+     "name_en": "AWS Cloud Women Manchester · Christmas Social",
      "tracks": [
       "Data"
      ],
-     "type": "Meetup",
-     "place": "待公布",
-     "fee": "待公布",
-     "free": false,
-     "deadline": null,
-     "women": "only",
-     "rec": false,
-     "link": "https://www.meetup.com/herplusdatamcr",
-     "when_en": "Thu 10 Dec (expected, date TBC)",
-     "fee_en": "TBC",
-     "place_en": "TBC",
-     "type_en": "Meetup",
      "tracks_en": [
       "Data"
      ],
-     "name_en": "HER+Data MCR monthly meetup"
+     "type": "Social",
+     "type_en": "Social",
+     "place": "AWS Offices, Hanover Building",
+     "place_en": "AWS Offices, Hanover Building",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.meetup.com/aws-cloud-women-manchester/events/315505369/"
+    },
+    {
+     "city": "Manchester",
+     "when": "12/3 周四 18:00–20:00",
+     "when_en": "Thu 3 Dec, 18:00–20:00",
+     "name": "Practically AI: Agentic Payments & AI Engineering",
+     "name_en": "Practically AI: Agentic Payments & AI Engineering",
+     "tracks": [
+      "Fintech"
+     ],
+     "tracks_en": [
+      "Fintech"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "Bally's Interactive, 60 Spring Gardens",
+     "place_en": "Bally's Interactive, 60 Spring Gardens",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/practically-ai-applied-ai-for-software-engineers-manchester/events/316893533/"
+    },
+    {
+     "city": "Manchester",
+     "when": "12/4 周五（时间见报名页）",
+     "when_en": "Fri 4 Dec, time on registration page",
+     "name": "Big 4 Careers Panel",
+     "name_en": "Big 4 Careers Panel",
+     "tracks": [
+      "Consulting",
+      "Finance"
+     ],
+     "tracks_en": [
+      "Consulting",
+      "Finance"
+     ],
+     "type": "Panel（仅限曼大学生）",
+     "type_en": "Panel (University of Manchester students only)",
+     "place": "University Place 4.206, University of Manchester",
+     "place_en": "University Place 4.206, University of Manchester",
+     "fee": "见报名页",
+     "fee_en": "See registration page",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": true,
+     "link": "https://www.eventbrite.com/e/big-4-careers-panel-tickets-2005503859029"
+    },
+    {
+     "city": "Manchester",
+     "when": "12/8 周二 18:00–20:00",
+     "when_en": "Tue 8 Dec, 18:00–20:00",
+     "name": "Manchester AI Collective · December Meetup",
+     "name_en": "Manchester AI Collective · December Meetup",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "ANS Group, 1 Archway, Hulme",
+     "place_en": "ANS Group, 1 Archway, Hulme",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/manchester-ai-collective/events/316944822/"
+    },
+    {
+     "city": "Manchester",
+     "when": "12/10 周四 17:00–20:00",
+     "when_en": "Thu 10 Dec, 17:00–20:00",
+     "name": "Manchester Data Platform User Group · Christmas Social",
+     "name_en": "Manchester Data Platform User Group · Christmas Social",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Social",
+     "type_en": "Social",
+     "place": "曼彻斯特（报名后公布）",
+     "place_en": "Manchester (shared after registration)",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/mcrdataplatform/events/317270230/"
+    },
+    {
+     "city": "Manchester",
+     "when": "12/10 周四（时间待官方发布）",
+     "when_en": "Thu 10 Dec, time TBC",
+     "name": "HER+Data MCR Monthly Meetup",
+     "name_en": "HER+Data MCR Monthly Meetup",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Meetup（预计，待官方发布）",
+     "type_en": "Meetup (expected, not yet announced)",
+     "place": "待公布",
+     "place_en": "TBC",
+     "fee": "待公布",
+     "fee_en": "TBC",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "only",
+     "rec": false,
+     "link": "https://www.meetup.com/herplusdatamcr"
+    },
+    {
+     "city": "Manchester",
+     "when": "12/18 周五 12:30–13:30",
+     "when_en": "Fri 18 Dec, 12:30–13:30",
+     "name": "Business Insights with IBISWorld",
+     "name_en": "Business Insights with IBISWorld",
+     "tracks": [
+      "Consulting"
+     ],
+     "tracks_en": [
+      "Consulting"
+     ],
+     "type": "Workshop",
+     "type_en": "Workshop",
+     "place": "Business & IP Centre, Manchester Central Library",
+     "place_en": "Business & IP Centre, Manchester Central Library",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/business-insights-with-ibisworld-tickets-2003665891619"
     }
    ]
   },
@@ -442,76 +677,129 @@
    "name": "Yorkshire & North East",
    "events": [
     {
-     "city": "York",
-     "when": "11/24 周二（时间见报名页）",
-     "name": "From Trading to AI: A Panel on the Future of Business & Consulting",
-     "tracks": [
-      "Consulting"
-     ],
-     "type": "Panel（180 Degrees Consulting York 主办）",
-     "place": "Berrick Saul Building, University of York",
-     "fee": "见报名页",
-     "free": false,
-     "deadline": null,
-     "women": null,
-     "rec": true,
-     "link": "https://www.eventbrite.co.uk/e/from-trading-to-ai-a-panel-on-the-future-of-business-consulting-tickets-2004646923913",
-     "when_en": "Tue 24 Nov (time on registration page)",
-     "fee_en": "See registration page",
-     "place_en": "Berrick Saul Building, University of York",
-     "type_en": "Panel (hosted by 180 Degrees Consulting York)",
-     "tracks_en": [
-      "Consulting"
-     ],
-     "name_en": "From Trading to AI: A Panel on the Future of Business & Consulting"
-    },
-    {
      "city": "Leeds",
      "when": "12/1 周二 18:00–20:00",
+     "when_en": "Tue 1 Dec, 18:00–20:00",
      "name": "The Marketing Meetup IRL: Leeds",
+     "name_en": "The Marketing Meetup IRL: Leeds",
      "tracks": [
+      "Marketing"
+     ],
+     "tracks_en": [
       "Marketing"
      ],
      "type": "Meetup",
+     "type_en": "Meetup",
      "place": "Genio",
+     "place_en": "Genio",
      "fee": "收费",
+     "fee_en": "Paid",
      "free": false,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/the-marketing-meetup-irl-leeds-tickets-2004023357810",
-     "when_en": "Tue 1 Dec, 18:00–20:00",
-     "fee_en": "Paid",
-     "place_en": "Genio",
-     "type_en": "Meetup",
-     "tracks_en": [
-      "Marketing"
+     "link": "https://www.eventbrite.co.uk/e/the-marketing-meetup-irl-leeds-tickets-2004023357810"
+    },
+    {
+     "city": "Leeds",
+     "when": "12/2 周三 10:00–15:00",
+     "when_en": "Wed 2 Dec, 10:00–15:00",
+     "name": "T5 Digital hosts Leeds Tech Together",
+     "name_en": "T5 Digital hosts Leeds Tech Together",
+     "tracks": [
+      "通用"
      ],
-     "name_en": "The Marketing Meetup IRL: Leeds"
+     "tracks_en": [
+      "General"
+     ],
+     "type": "Networking",
+     "type_en": "Networking",
+     "place": "Hippo Campus, 26 Aire Street",
+     "place_en": "Hippo Campus, 26 Aire Street",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/t5-digital-hosts-leeds-tech-together-tickets-2003912936537"
     },
     {
      "city": "Leeds",
      "when": "12/2 周三 17:30–20:30",
+     "when_en": "Wed 2 Dec, 17:30–20:30",
      "name": "HerFinance Circle: The FD of Tomorrow",
+     "name_en": "HerFinance Circle: The FD of Tomorrow",
      "tracks": [
       "Finance"
      ],
-     "type": "Panel + Networking（面向从业者）",
-     "place": "Banyan Bar & Kitchen",
-     "fee": "收费",
-     "free": false,
-     "deadline": null,
-     "women": "theme",
-     "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/herfinance-circle-the-fd-of-tomorrow-leading-finance-in-a-changing-world-tickets-2003960609127",
-     "when_en": "Wed 2 Dec, 17:30–20:30",
-     "fee_en": "Paid",
-     "place_en": "Banyan Bar & Kitchen",
-     "type_en": "Panel + Networking (for professionals)",
      "tracks_en": [
       "Finance"
      ],
-     "name_en": "HerFinance Circle: The FD of Tomorrow"
+     "type": "Panel + Networking",
+     "type_en": "Panel + Networking",
+     "place": "Banyan Bar & Kitchen",
+     "place_en": "Banyan Bar & Kitchen",
+     "fee": "收费",
+     "fee_en": "Paid",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/herfinance-circle-the-fd-of-tomorrow-leading-finance-in-a-changing-world-tickets-2003960609127"
+    },
+    {
+     "city": "Leeds",
+     "when": "12/7 周一 09:45–12:30",
+     "when_en": "Mon 7 Dec, 09:45–12:30",
+     "name": "AI and SEO: Your 2027 Success Plan",
+     "name_en": "AI and SEO: Your 2027 Success Plan",
+     "tracks": [
+      "Marketing"
+     ],
+     "tracks_en": [
+      "Marketing"
+     ],
+     "type": "Workshop",
+     "type_en": "Workshop",
+     "place": "Business & IP Centre, Leeds Central Library",
+     "place_en": "Business & IP Centre, Leeds Central Library",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/ai-and-seo-your-2027-success-plan-tickets-2004883583769"
+    },
+    {
+     "city": "Leeds",
+     "when": "12/10 周四 17:30–20:00",
+     "when_en": "Thu 10 Dec, 17:30–20:00",
+     "name": "Databricks North Connect #1",
+     "name_en": "Databricks North Connect #1",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "Brewery Place, LS10 1NE",
+     "place_en": "Brewery Place, LS10 1NE",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/databricks-north-connect/events/317074453/"
     }
    ]
   },
@@ -520,27 +808,130 @@
    "events": [
     {
      "city": "Birmingham",
-     "when": "12/8 周二 19:00–22:00",
-     "name": "Birmingham Tech Network · Evening Drinks",
+     "when": "12/1 周二 08:00–10:00",
+     "when_en": "Tue 1 Dec, 08:00–10:00",
+     "name": "Bank of England · Autumn Update",
+     "name_en": "Bank of England · Autumn Update",
      "tracks": [
-      "Tech"
+      "Finance",
+      "Sell-side"
      ],
-     "type": "Networking",
-     "place": "Slug & Lettuce Birmingham",
-     "fee": "收费",
-     "free": false,
+     "tracks_en": [
+      "Finance",
+      "Sell-side"
+     ],
+     "type": "Briefing",
+     "type_en": "Briefing",
+     "place": "Heligan Group, St Philip's Place",
+     "place_en": "Heligan Group, St Philip's Place",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/birmingham-tech-network-btn-evening-drinks-meet-new-people-in-tech-tickets-1992126708612",
-     "when_en": "Tue 8 Dec, 19:00–22:00",
-     "fee_en": "Paid",
-     "place_en": "Slug & Lettuce Birmingham",
-     "type_en": "Networking",
-     "tracks_en": [
-      "Tech"
+     "link": "https://www.eventbrite.co.uk/e/bank-of-england-autumn-update-tickets-1999549975804"
+    },
+    {
+     "city": "Birmingham",
+     "when": "12/1 周二 13:00–16:30",
+     "when_en": "Tue 1 Dec, 13:00–16:30",
+     "name": "University of Birmingham Statistics and Data Science Day",
+     "name_en": "University of Birmingham Statistics and Data Science Day",
+     "tracks": [
+      "Data"
      ],
-     "name_en": "Birmingham Tech Network · Evening Drinks"
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Talks",
+     "type_en": "Talks",
+     "place": "Aston Webb Building G33, University of Birmingham",
+     "place_en": "Aston Webb Building G33, University of Birmingham",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/university-of-birmingham-statistics-and-data-science-day-tickets-2004526261007"
+    },
+    {
+     "city": "Birmingham",
+     "when": "12/2 周三 17:45–19:45",
+     "when_en": "Wed 2 Dec, 17:45–19:45",
+     "name": "#PBIBRUM Power BI December Meetup",
+     "name_en": "#PBIBRUM Power BI December Meetup",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "Eleven Brindley Place",
+     "place_en": "Eleven Brindley Place",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/birmingham-power-bi-meet-up-group/events/317283012/"
+    },
+    {
+     "city": "Leamington Spa",
+     "when": "12/8 周二 18:00–20:00",
+     "when_en": "Tue 8 Dec, 18:00–20:00",
+     "name": "The Marketing Meetup IRL: Leamington Spa",
+     "name_en": "The Marketing Meetup IRL: Leamington Spa",
+     "tracks": [
+      "Marketing"
+     ],
+     "tracks_en": [
+      "Marketing"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "1 Mill Street, Leamington Spa",
+     "place_en": "1 Mill Street, Leamington Spa",
+     "fee": "见报名页",
+     "fee_en": "See registration page",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/the-marketing-meetup-irl-leamington-spa-tickets-2004116412138"
+    },
+    {
+     "city": "Birmingham",
+     "when": "12/8 周二 19:00–22:00",
+     "when_en": "Tue 8 Dec, 19:00–22:00",
+     "name": "Birmingham Tech Network · Evening Drinks",
+     "name_en": "Birmingham Tech Network · Evening Drinks",
+     "tracks": [
+      "通用"
+     ],
+     "tracks_en": [
+      "General"
+     ],
+     "type": "Networking",
+     "type_en": "Networking",
+     "place": "Slug & Lettuce Birmingham",
+     "place_en": "Slug & Lettuce Birmingham",
+     "fee": "见报名页",
+     "fee_en": "See registration page",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/birmingham-tech-network-btn-evening-drinks-meet-new-people-in-tech-tickets-1992126708612"
     }
    ]
   },
@@ -549,105 +940,180 @@
    "events": [
     {
      "city": "Edinburgh",
-     "when": "11/24 周二 17:30",
-     "name": "Tech Meetup Edinburgh — November",
+     "when": "12/2 周三 18:30–20:00",
+     "when_en": "Wed 2 Dec, 18:30–20:00",
+     "name": "More Than Games: Reimagining the Future of Financial Engagement",
+     "name_en": "More Than Games: Reimagining the Future of Financial Engagement",
      "tracks": [
-      "Data",
-      "Tech"
+      "Fintech"
      ],
-     "type": "Meetup",
-     "place": "报名后公布",
+     "tracks_en": [
+      "Fintech"
+     ],
+     "type": "Talk + Networking",
+     "type_en": "Talk + Networking",
+     "place": "Skyscanner, Quartermile One",
+     "place_en": "Skyscanner, Quartermile One",
      "fee": "免费",
+     "fee_en": "Free",
      "free": true,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://luma.com/8usniofw",
-     "when_en": "Tue 24 Nov, 17:30",
-     "fee_en": "Free",
-     "place_en": "Shared after registration",
-     "type_en": "Meetup",
-     "tracks_en": [
-      "Data",
-      "Tech"
-     ],
-     "name_en": "Tech Meetup Edinburgh — November"
+     "link": "https://www.eventbrite.co.uk/e/more-than-games-reimagining-the-future-of-financial-engagement-tickets-2004278529034"
     },
     {
      "city": "Edinburgh",
-     "when": "11/25 周三 8:30–10:30",
-     "name": "Can You Trust AI With the Numbers? Finance Leaders' Breakfast",
+     "when": "12/2 周三 18:30–21:30",
+     "when_en": "Wed 2 Dec, 18:30–21:30",
+     "name": "ML + Data Science Joint December Social",
+     "name_en": "ML + Data Science Joint December Social",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Social",
+     "type_en": "Social",
+     "place": "56 North, 2 West Crosscauseway",
+     "place_en": "56 North, 2 West Crosscauseway",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/edinburgh-data-science-ai/events/317380995/"
+    },
+    {
+     "city": "Edinburgh",
+     "when": "12/7 周一 18:30–20:00",
+     "when_en": "Mon 7 Dec, 18:30–20:00",
+     "name": "Sandy Nairn Book Launch: How AI Will Move Markets",
+     "name_en": "Sandy Nairn Book Launch: How AI Will Move Markets",
      "tracks": [
       "Finance",
-      "Fintech"
+      "Buy-side"
      ],
-     "type": "Panel（面向从业者）",
-     "place": "RBS Edinburgh",
-     "fee": "未标明",
+     "tracks_en": [
+      "Finance",
+      "Buy-side"
+     ],
+     "type": "Talk",
+     "type_en": "Talk",
+     "place": "Library of Mistakes, 33A Melville Street Lane",
+     "place_en": "Library of Mistakes, 33A Melville Street Lane",
+     "fee": "免费–£9",
+     "fee_en": "Free–£9",
      "free": false,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.fintechscotland.com/events/",
-     "when_en": "Wed 25 Nov, 8:30–10:30",
-     "fee_en": "Not stated",
-     "place_en": "RBS Edinburgh",
-     "type_en": "Panel (for professionals)",
-     "tracks_en": [
-      "Finance",
-      "Fintech"
-     ],
-     "name_en": "Can You Trust AI With the Numbers? Finance Leaders' Breakfast"
+     "link": "https://www.eventbrite.co.uk/e/sandy-nairn-book-launch-how-ai-will-move-markets-tickets-2004768721212"
     },
     {
      "city": "Edinburgh",
-     "when": "11/26 周四 9:00–10:30",
-     "name": "Edinburgh Professionals Quarterly Networking",
+     "when": "12/8 周二 14:30–16:30",
+     "when_en": "Tue 8 Dec, 14:30–16:30",
+     "name": "Edinburgh Marketing & Advertising Network · December Meetup",
+     "name_en": "Edinburgh Marketing & Advertising Network · December Meetup",
      "tracks": [
-      "通用"
+      "Marketing"
      ],
-     "type": "Networking",
-     "place": "CodeBase Edinburgh",
+     "tracks_en": [
+      "Marketing"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "LEVELS cafe, 12 Holyrood Rd",
+     "place_en": "LEVELS cafe, 12 Holyrood Rd",
      "fee": "免费",
+     "fee_en": "Free",
      "free": true,
      "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": true,
+     "link": "https://www.meetup.com/edinburgh-marketing-meetup/events/316497249/"
+    },
+    {
+     "city": "Edinburgh",
+     "when": "12/9 周三 15:00–18:00",
+     "when_en": "Wed 9 Dec, 15:00–18:00",
+     "name": "Nature Finance: Research Showcase",
+     "name_en": "Nature Finance: Research Showcase",
+     "tracks": [
+      "Finance"
+     ],
+     "tracks_en": [
+      "Finance"
+     ],
+     "type": "Showcase",
+     "type_en": "Showcase",
+     "place": "University of Edinburgh Business School, 29 Buccleuch Place",
+     "place_en": "University of Edinburgh Business School, 29 Buccleuch Place",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/edinburgh-professionals-quarterly-networking-thursday-26th-november-tickets-1991565411758",
-     "when_en": "Thu 26 Nov, 9:00–10:30",
-     "fee_en": "Free",
-     "place_en": "CodeBase Edinburgh",
-     "type_en": "Networking",
-     "tracks_en": [
-      "General"
-     ],
-     "name_en": "Edinburgh Professionals Quarterly Networking"
+     "link": "https://www.eventbrite.co.uk/e/nature-finance-research-showcase-tickets-2004371013658"
     },
     {
      "city": "Edinburgh",
      "when": "12/10 周四 18:00–20:30",
+     "when_en": "Thu 10 Dec, 18:00–20:30",
      "name": "Who Builds the Future? Women, AI, and Digital Justice",
+     "name_en": "Who Builds the Future? Women, AI, and Digital Justice",
      "tracks": [
-      "Data",
-      "AI"
+      "Data"
      ],
-     "type": "放映 + 讨论",
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Screening + Discussion",
+     "type_en": "Screening + Discussion",
      "place": "CodeBase Edinburgh",
+     "place_en": "CodeBase Edinburgh",
      "fee": "免费",
+     "fee_en": "Free",
      "free": true,
      "deadline": null,
+     "deadline_en": null,
      "women": "theme",
      "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/who-builds-the-future-women-ai-and-digital-justice-tickets-2001056106682",
-     "when_en": "Thu 10 Dec, 18:00–20:30",
-     "fee_en": "Free",
-     "place_en": "CodeBase Edinburgh",
-     "type_en": "Screening + discussion",
-     "tracks_en": [
-      "Data",
-      "AI"
+     "link": "https://www.eventbrite.co.uk/e/who-builds-the-future-women-ai-and-digital-justice-tickets-2001056106682"
+    },
+    {
+     "city": "Edinburgh",
+     "when": "12/15 周二 09:30–16:30",
+     "when_en": "Tue 15 Dec, 09:30–16:30",
+     "name": "She Scales: Rock-Solid Frameworks for Future Growth",
+     "name_en": "She Scales: Rock-Solid Frameworks for Future Growth",
+     "tracks": [
+      "Finance"
      ],
-     "name_en": "Who Builds the Future? Women, AI, and Digital Justice"
+     "tracks_en": [
+      "Finance"
+     ],
+     "type": "Workshop",
+     "type_en": "Workshop",
+     "place": "Royal Bank Accelerator, 142–144 Princes Street",
+     "place_en": "Royal Bank Accelerator, 142–144 Princes Street",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/she-scales-rock-solid-frameworks-for-frameworks-for-future-growth-tickets-2004117677924"
     }
    ]
   },
@@ -655,76 +1121,204 @@
    "name": "South West & Wales",
    "events": [
     {
-     "city": "Bristol",
-     "when": "11/24 周二 16:30–21:30",
-     "name": "AI: Reshaping Our World and the Future of Finance（AICPA & CIMA）",
+     "city": "Cardiff",
+     "when": "12/1 周二 09:30–12:30",
+     "when_en": "Tue 1 Dec, 09:30–12:30",
+     "name": "Marketing Cymru #2",
+     "name_en": "Marketing Cymru #2",
      "tracks": [
-      "Finance"
+      "Marketing"
+     ],
+     "tracks_en": [
+      "Marketing"
      ],
      "type": "Conference",
-     "place": "Aerospace Bristol, Patchway",
-     "fee": "见 Eventbrite",
-     "free": false,
+     "type_en": "Conference",
+     "place": "Wales Millennium Centre",
+     "place_en": "Wales Millennium Centre",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/ai-reshaping-our-world-and-the-future-of-finance-tickets-1991452841056",
-     "when_en": "Tue 24 Nov, 16:30–21:30",
-     "fee_en": "See Eventbrite",
-     "place_en": "Aerospace Bristol, Patchway",
-     "type_en": "Conference",
-     "tracks_en": [
-      "Finance"
-     ],
-     "name_en": "AI: Reshaping Our World and the Future of Finance (AICPA & CIMA)"
+     "link": "https://www.eventbrite.co.uk/e/marketing-cymru-2-celebrating-marketing-business-in-wales-tickets-2004586176215"
     },
     {
      "city": "Bristol",
-     "when": "11/25 周三（时间见报名页）",
-     "name": "She Scales x WIBF: Cheers to 2027",
+     "when": "12/2 周三 18:00–20:00",
+     "when_en": "Wed 2 Dec, 18:00–20:00",
+     "name": "Bristol Data Intelligence Network · December",
+     "name_en": "Bristol Data Intelligence Network · December",
      "tracks": [
-      "Finance"
+      "Data"
      ],
-     "type": "Networking",
-     "place": "Bristol BS2 0PT",
-     "fee": "见报名页",
-     "free": false,
-     "deadline": null,
-     "women": "theme",
-     "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/she-scales-x-wibf-cheers-to-2027-tickets-2003908534370",
-     "when_en": "Wed 25 Nov (time on registration page)",
-     "fee_en": "See registration page",
-     "place_en": "Bristol BS2 0PT",
-     "type_en": "Networking",
      "tracks_en": [
-      "Finance"
+      "Data"
      ],
-     "name_en": "She Scales x WIBF: Cheers to 2027"
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "DeskLodge House, 2 Redcliffe Way",
+     "place_en": "DeskLodge House, 2 Redcliffe Way",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/bristol-data-intelligence-network/events/312377437/"
     },
     {
      "city": "Cardiff",
-     "when": "12/1 周二 9:30–12:30",
-     "name": "Marketing Cymru #2",
+     "when": "12/3 周四 18:00–21:00",
+     "when_en": "Thu 3 Dec, 18:00–21:00",
+     "name": "DCUK Low Key Christmas Data Meetup Cardiff",
+     "name_en": "DCUK Low Key Christmas Data Meetup Cardiff",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "Y Mochyn Du, Pontcanna",
+     "place_en": "Y Mochyn Du, Pontcanna",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/dcuk-low-key-data-meetups/events/317451678/"
+    },
+    {
+     "city": "Bristol",
+     "when": "12/8 周二 19:00–22:00",
+     "when_en": "Tue 8 Dec, 19:00–22:00",
+     "name": "South West Data Social",
+     "name_en": "South West Data Social",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Social",
+     "type_en": "Social",
+     "place": "The Watershed, 1 Canon's Road",
+     "place_en": "The Watershed, 1 Canon's Road",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/south-west-data/events/317486349/"
+    },
+    {
+     "city": "Bristol",
+     "when": "12/9 周三 18:00–20:30",
+     "when_en": "Wed 9 Dec, 18:00–20:30",
+     "name": "Women's Tech Hub · Workshop Wednesdays",
+     "name_en": "Women's Tech Hub · Workshop Wednesdays",
+     "tracks": [
+      "通用"
+     ],
+     "tracks_en": [
+      "General"
+     ],
+     "type": "Workshop",
+     "type_en": "Workshop",
+     "place": "DeskLodge House, 2 Redcliffe Way",
+     "place_en": "DeskLodge House, 2 Redcliffe Way",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.meetup.com/womens-tech-hub-bristol/events/317051290/"
+    },
+    {
+     "city": "Bristol",
+     "when": "12/10 周四 09:30–11:30",
+     "when_en": "Thu 10 Dec, 09:30–11:30",
+     "name": "AI for Sales and Marketing",
+     "name_en": "AI for Sales and Marketing",
      "tracks": [
       "Marketing"
      ],
-     "type": "Conference",
-     "place": "Wales Millennium Centre",
-     "fee": "免费",
-     "free": true,
-     "deadline": null,
-     "women": null,
-     "rec": false,
-     "link": "https://www.eventbrite.co.uk/e/marketing-cymru-2-celebrating-marketing-business-in-wales-tickets-2004586176215",
-     "when_en": "Tue 1 Dec, 9:30–12:30",
-     "fee_en": "Free",
-     "place_en": "Wales Millennium Centre",
-     "type_en": "Conference",
      "tracks_en": [
       "Marketing"
      ],
-     "name_en": "Marketing Cymru #2"
+     "type": "Workshop",
+     "type_en": "Workshop",
+     "place": "The Gatehouse, Hartcliffe",
+     "place_en": "The Gatehouse, Hartcliffe",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.eventbrite.co.uk/e/ai-for-sales-and-marketing-tickets-2002556252659"
+    },
+    {
+     "city": "Bristol",
+     "when": "12/14 周一 18:00–20:00",
+     "when_en": "Mon 14 Dec, 18:00–20:00",
+     "name": "PyData Bristol · 30th Meetup + Xmas Social",
+     "name_en": "PyData Bristol · 30th Meetup + Xmas Social",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Meetup",
+     "type_en": "Meetup",
+     "place": "Totos By The River, 125 Redcliff St",
+     "place_en": "Totos By The River, 125 Redcliff St",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/pydata-bristol/events/317399055/"
+    },
+    {
+     "city": "Bristol",
+     "when": "12/18 周五 19:00–22:00",
+     "when_en": "Fri 18 Dec, 19:00–22:00",
+     "name": "Christmas Data Beers",
+     "name_en": "Christmas Data Beers",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Social",
+     "type_en": "Social",
+     "place": "Left Handed Giant brewpub, Finzels Reach",
+     "place_en": "Left Handed Giant brewpub, Finzels Reach",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/databristol/events/317181269/"
     }
    ]
   },
@@ -733,78 +1327,182 @@
    "events": [
     {
      "city": "Online",
-     "when": "11/24 周二 14:00–15:00",
-     "name": "Introduction to R Shiny（免费 workshop）",
+     "when": "12/2 周三 15:00–16:00",
+     "when_en": "Wed 2 Dec, 15:00–16:00",
+     "name": "Tokenization Was the Beginning: Agentic Capital Markets",
+     "name_en": "Tokenization Was the Beginning: Agentic Capital Markets",
      "tracks": [
-      "Data"
+      "Fintech"
      ],
-     "type": "Workshop",
+     "tracks_en": [
+      "Fintech"
+     ],
+     "type": "Webinar",
+     "type_en": "Webinar",
      "place": "线上",
+     "place_en": "Online",
      "fee": "免费",
+     "fee_en": "Free",
      "free": true,
      "deadline": null,
+     "deadline_en": null,
      "women": null,
      "rec": false,
-     "link": "https://www.meetup.com/manchester-data-intelligence-network/events/317048566/",
-     "when_en": "Tue 24 Nov, 14:00–15:00",
-     "fee_en": "Free",
-     "place_en": "Online",
-     "type_en": "Workshop",
-     "tracks_en": [
-      "Data"
-     ],
-     "name_en": "Introduction to R Shiny (free workshop)"
+     "link": "https://www.meetup.com/lfdt-london/events/317457143/"
     },
     {
      "city": "Online",
-     "when": "11/26 周四 9:30–10:30",
-     "name": "ICAEW Women in Finance insight group",
+     "when": "12/2 周三 16:00–18:00",
+     "when_en": "Wed 2 Dec, 16:00–18:00",
+     "name": "TechConnect: Global Virtual Job & Networking Event for Data, AI and Tech",
+     "name_en": "TechConnect: Global Virtual Job & Networking Event for Data, AI and Tech",
      "tracks": [
-      "Finance"
+      "Data",
+      "职业发展"
      ],
-     "type": "Webinar",
+     "tracks_en": [
+      "Data",
+      "Careers"
+     ],
+     "type": "Virtual Job Fair",
+     "type_en": "Virtual Job Fair",
      "place": "线上",
-     "fee": "免费（主要面向 ICAEW 会员）",
+     "place_en": "Online",
+     "fee": "免费",
+     "fee_en": "Free",
      "free": true,
      "deadline": null,
-     "women": "theme",
-     "rec": false,
-     "link": "https://events.icaew.com/pd/32304",
-     "when_en": "Thu 26 Nov, 9:30–10:30",
-     "fee_en": "Free (mainly for ICAEW members)",
-     "place_en": "Online",
-     "type_en": "Webinar",
-     "tracks_en": [
-      "Finance"
+     "deadline_en": null,
+     "women": null,
+     "rec": true,
+     "link": "https://www.meetup.com/ac-lhr/events/316368098/"
+    },
+    {
+     "city": "Online",
+     "when": "12/3 周四 16:00–17:00",
+     "when_en": "Thu 3 Dec, 16:00–17:00",
+     "name": "Humanizing Data Strategy",
+     "name_en": "Humanizing Data Strategy",
+     "tracks": [
+      "Data"
      ],
-     "name_en": "ICAEW Women in Finance insight group"
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Webinar",
+     "type_en": "Webinar",
+     "place": "线上",
+     "place_en": "Online",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/data-community-org/events/317367083/"
+    },
+    {
+     "city": "Online",
+     "when": "12/9 周三 10:00–12:00",
+     "when_en": "Wed 9 Dec, 10:00–12:00",
+     "name": "From Zero to Your First AI-Generated GTM Setup: AI 101",
+     "name_en": "From Zero to Your First AI-Generated GTM Setup: AI 101",
+     "tracks": [
+      "Marketing"
+     ],
+     "tracks_en": [
+      "Marketing"
+     ],
+     "type": "Webinar",
+     "type_en": "Webinar",
+     "place": "线上",
+     "place_en": "Online",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/london-digital-analytics/events/317393602/"
+    },
+    {
+     "city": "Online",
+     "when": "12/9–12/10 周三–周四 11:00 起",
+     "when_en": "Wed 9 Dec – Thu 10 Dec, from 11:00",
+     "name": "PyData Global 2026",
+     "name_en": "PyData Global 2026",
+     "tracks": [
+      "Data"
+     ],
+     "tracks_en": [
+      "Data"
+     ],
+     "type": "Online Conference",
+     "type_en": "Online Conference",
+     "place": "线上",
+     "place_en": "Online",
+     "fee": "见报名页",
+     "fee_en": "See registration page",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": null,
+     "rec": false,
+     "link": "https://www.meetup.com/pydata-london-meetup/events/317164763/"
     },
     {
      "city": "Online",
      "when": "12/9 周三 16:00",
-     "name": "Career planning for 2027: Mapping your next moves",
+     "when_en": "Wed 9 Dec, 16:00",
+     "name": "Career planning for 2027: Mapping your next moves (SheCanCode)",
+     "name_en": "Career planning for 2027: Mapping your next moves (SheCanCode)",
      "tracks": [
       "职业发展"
      ],
-     "type": "Webinar（SheCanCode）",
-     "place": "线上",
-     "fee": "未标明",
-     "free": false,
-     "deadline": null,
-     "women": "theme",
-     "rec": false,
-     "link": "https://community.shecancode.io/networks/events/190935",
-     "when_en": "Wed 9 Dec, 16:00",
-     "fee_en": "Not stated",
-     "place_en": "Online",
-     "type_en": "Webinar (SheCanCode)",
      "tracks_en": [
       "Careers"
      ],
-     "name_en": "Career planning for 2027: Mapping your next moves"
+     "type": "Webinar",
+     "type_en": "Webinar",
+     "place": "线上",
+     "place_en": "Online",
+     "fee": "未标明",
+     "fee_en": "Not stated",
+     "free": false,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://community.shecancode.io/networks/events/190935"
+    },
+    {
+     "city": "Online",
+     "when": "12/14 周一 18:00–19:00",
+     "when_en": "Mon 14 Dec, 18:00–19:00",
+     "name": "Women On the RISE Speed Networking (Online)",
+     "name_en": "Women On the RISE Speed Networking (Online)",
+     "tracks": [
+      "通用"
+     ],
+     "tracks_en": [
+      "General"
+     ],
+     "type": "Speed Networking",
+     "type_en": "Speed Networking",
+     "place": "线上",
+     "place_en": "Online",
+     "fee": "免费",
+     "fee_en": "Free",
+     "free": true,
+     "deadline": null,
+     "deadline_en": null,
+     "women": "theme",
+     "rec": false,
+     "link": "https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316060527/"
     }
    ]
   }
- ],
- "period_en": "19 Nov – 17 Dec"
+ ]
 }
