@@ -1207,14 +1207,21 @@ table.aw a { color: var(--accent); }
       if (view === "awards") renderAwards();
     }
   }).catch(() => {});
-  fetch("sizes.json").then((r) => (r.ok ? r.json() : null)).then((j) => {
+  // Large files may be published in parts (<name>.parts.json lists them): join the parts if the list exists, else read <name>.json.
+  function getJSON(name) {
+    const ok = (r) => { if (!r.ok) throw new Error(r.status); return r; };
+    return fetch(name.replace(/\.json$/, ".parts.json"), { cache: "no-cache" }).then((r) => r.ok ? r.json().then((m) =>
+      Promise.all(m.parts.map((p) => fetch(p).then(ok).then((r) => r.text())))).then((t) => JSON.parse(t.join("")))
+      : fetch(name).then(ok).then((r) => r.json()));
+  }
+  getJSON("sizes.json").catch(() => null).then((j) => {
     if (j && j.sizes) { CH = new Map(Object.entries(j.sizes)); chMeta = j.meta || null; if (D) { buildFilters(); results = filter(); render(); } }
   }).catch(() => {});
   fetch("links.json").then((r) => (r.ok ? r.json() : {})).then((j) => {
     staticLinks = new Map(Object.entries(j || {})); mergeLinks(); if (D) { buildFilters(); results = filter(); render(); }
   }).catch(() => {});
   if (FEEDBACK_URL) { const f = $("feedback"); f.href = FEEDBACK_URL; f.hidden = false; }
-  fetch("data.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+  getJSON("data.json").then((d) => {
     D = d;
     setMeta();
     const counts = new Map(); d.rows.forEach((r) => counts.set(r[1], (counts.get(r[1]) || 0) + 1));
